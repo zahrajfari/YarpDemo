@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductService", "ProductSe
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{DB709DC3-9B54-419C-A444-91862D227014}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TokenGenerator", "TokenGenerator\TokenGenerator.csproj", "{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,6 +57,18 @@ Global
 		{DB709DC3-9B54-419C-A444-91862D227014}.Release|x64.Build.0 = Release|Any CPU
 		{DB709DC3-9B54-419C-A444-91862D227014}.Release|x86.ActiveCfg = Release|Any CPU
 		{DB709DC3-9B54-419C-A444-91862D227014}.Release|x86.Build.0 = Release|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Debug|x64.Build.0 = Debug|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Debug|x86.Build.0 = Debug|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Release|x64.ActiveCfg = Release|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Release|x64.Build.0 = Release|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Release|x86.ActiveCfg = Release|Any CPU
+		{3299DCEC-FA9F-4559-A388-0AB8CD2B4361}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

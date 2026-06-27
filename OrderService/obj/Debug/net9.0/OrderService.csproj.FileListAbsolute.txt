@@ -26,3 +26,4 @@ G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\refint\OrderService.dll
 G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\OrderService.pdb
 G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\OrderService.genruntimeconfig.cache
 G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\ref\OrderService.dll
+G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\OrderService.sourcelink.json

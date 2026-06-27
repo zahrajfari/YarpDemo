@@ -1,23 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "7sPCqXJjJnk=",
+  "dgSpecHash": "+kEBrixbef4=",
   "success": true,
   "projectFilePath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.16\\microsoft.netcore.app.ref.9.0.16.nupkg.sha512",
-    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.16\\microsoft.windowsdesktop.app.ref.9.0.16.nupkg.sha512",
-    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.16\\microsoft.aspnetcore.app.ref.9.0.16.nupkg.sha512",
-    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.16\\microsoft.netcore.app.host.win-x64.9.0.16.nupkg.sha512"
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.17\\microsoft.netcore.app.ref.9.0.17.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.17\\microsoft.windowsdesktop.app.ref.9.0.17.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.17\\microsoft.aspnetcore.app.ref.9.0.17.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.17\\microsoft.netcore.app.host.win-x64.9.0.17.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://repo.toptec.ir/repository/nexus-group/index.json.",
-      "projectPath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
-      "warningLevel": 1,
-      "filePath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
-      "targetGraphs": []
-    }
-  ]
+  "logs": []
 }

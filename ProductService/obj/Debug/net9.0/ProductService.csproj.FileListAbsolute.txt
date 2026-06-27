@@ -26,3 +26,4 @@ G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\refint\ProductService.dll
 G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ProductService.pdb
 G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ProductService.genruntimeconfig.cache
 G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ref\ProductService.dll
+G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ProductService.sourcelink.json
