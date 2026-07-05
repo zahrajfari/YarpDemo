@@ -27,3 +27,13 @@ G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ProductService.pdb
 G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ProductService.genruntimeconfig.cache
 G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ref\ProductService.dll
 G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ProductService.sourcelink.json
+G:\projects\YarpDemo\ProductService\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+G:\projects\YarpDemo\ProductService\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+G:\projects\YarpDemo\ProductService\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\projects\YarpDemo\ProductService\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+G:\projects\YarpDemo\ProductService\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+G:\projects\YarpDemo\ProductService\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\projects\YarpDemo\ProductService\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+G:\projects\YarpDemo\ProductService\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ProductService.csproj.AssemblyReference.cache
+G:\projects\YarpDemo\ProductService\obj\Debug\net9.0\ProductS.A0FC5512.Up2Date

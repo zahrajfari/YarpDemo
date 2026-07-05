@@ -1,13 +1,58 @@
 {
   "version": 2,
-  "dgSpecHash": "+kEBrixbef4=",
+  "dgSpecHash": "f2oBfHnnWDw=",
   "success": true,
   "projectFilePath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\9.0.17\\microsoft.aspnetcore.authentication.jwtbearer.9.0.17.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.0.1\\microsoft.identitymodel.abstractions.8.0.1.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.0.1\\microsoft.identitymodel.jsonwebtokens.8.0.1.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.identitymodel.logging\\8.0.1\\microsoft.identitymodel.logging.8.0.1.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.0.1\\microsoft.identitymodel.protocols.8.0.1.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.0.1\\microsoft.identitymodel.protocols.openidconnect.8.0.1.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.0.1\\microsoft.identitymodel.tokens.8.0.1.nupkg.sha512",
+    "C:\\Users\\mcf\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.0.1\\system.identitymodel.tokens.jwt.8.0.1.nupkg.sha512",
     "C:\\Users\\mcf\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.17\\microsoft.netcore.app.ref.9.0.17.nupkg.sha512",
     "C:\\Users\\mcf\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.17\\microsoft.windowsdesktop.app.ref.9.0.17.nupkg.sha512",
     "C:\\Users\\mcf\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.17\\microsoft.aspnetcore.app.ref.9.0.17.nupkg.sha512",
     "C:\\Users\\mcf\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.17\\microsoft.netcore.app.host.win-x64.9.0.17.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://repo.toptec.ir/repository/nexus-group/index.json.",
+      "projectPath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
+      "warningLevel": 1,
+      "filePath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://repo.toptec.ir/repository/nuget-download/index.json.",
+      "projectPath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
+      "warningLevel": 1,
+      "filePath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://repo.mvmco.ir/repository/nuget-group/index.json.",
+      "projectPath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
+      "warningLevel": 1,
+      "filePath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://starrepo.mvmco.org/repository/nuget-group/index.json.",
+      "projectPath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
+      "warningLevel": 1,
+      "filePath": "G:\\projects\\YarpDemo\\OrderService\\OrderService.csproj",
+      "targetGraphs": []
+    }
+  ]
 }

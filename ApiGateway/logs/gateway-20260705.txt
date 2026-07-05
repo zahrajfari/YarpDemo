@@ -1,0 +1,129 @@
+2026-07-05 11:48:26.648 +03:30 [INF] User profile is available. Using 'C:\Users\mcf\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-05 11:48:26.700 +03:30 [INF] Loading proxy data from config.
+2026-07-05 11:48:26.919 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:48:26.920 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:48:26.929 +03:30 [INF] Active health state of destination `orders-1` on cluster `orders-cluster` is set to '"Healthy"'.
+2026-07-05 11:48:26.931 +03:30 [INF] Active health state of destination `orders-2` on cluster `orders-cluster` is set to '"Healthy"'.
+2026-07-05 11:48:27.020 +03:30 [INF] Now listening on: http://localhost:5000
+2026-07-05 11:48:27.022 +03:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 11:48:27.023 +03:30 [INF] Hosting environment: Development
+2026-07-05 11:48:27.024 +03:30 [INF] Content root path: G:\projects\YarpDemo\ApiGateway
+2026-07-05 11:48:50.389 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/orders - null null
+2026-07-05 11:48:51.929 +03:30 [INF] Executing endpoint 'orders-route'
+2026-07-05 11:48:51.935 +03:30 [WRN] More than one destination available for cluster 'orders-cluster', load balancing may not be configured correctly. Choosing randomly.
+2026-07-05 11:48:51.968 +03:30 [INF] Proxying to http://localhost:5003/api/api/orders HTTP/2 RequestVersionOrLower 
+2026-07-05 11:48:51.984 +03:30 [INF] Received HTTP/1.1 response 404.
+2026-07-05 11:48:51.990 +03:30 [INF] Executed endpoint 'orders-route'
+2026-07-05 11:48:51.993 +03:30 [INF] HTTP GET /api/orders → 404 (1588ms)
+2026-07-05 11:48:52.008 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/orders - 404 0 null 1619.9982ms
+2026-07-05 11:48:56.938 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:48:56.938 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:49:02.430 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/admin/anything - null null
+2026-07-05 11:49:02.443 +03:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/3/2026 7:45:05 PM', Current time (UTC): '7/5/2026 8:19:02 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-07-05 11:49:02.470 +03:30 [WRN] JWT failed: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/3/2026 7:45:05 PM', Current time (UTC): '7/5/2026 8:19:02 AM'.
+2026-07-05 11:49:02.474 +03:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '7/3/2026 7:45:05 PM', Current time (UTC): '7/5/2026 8:19:02 AM'.
+2026-07-05 11:49:02.477 +03:30 [INF] Authorization failed. These requirements were not met:
+ClaimsAuthorizationRequirement:Claim.Type=role and Claim.Value is one of the following values: (admin)
+2026-07-05 11:49:02.482 +03:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-07-05 11:49:02.484 +03:30 [INF] HTTP GET /admin/anything → 401 (51ms)
+2026-07-05 11:49:02.486 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/admin/anything - 401 0 null 55.4082ms
+2026-07-05 11:49:25.468 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/admin/anything - null null
+2026-07-05 11:49:25.475 +03:30 [INF] Authorization failed. These requirements were not met:
+ClaimsAuthorizationRequirement:Claim.Type=role and Claim.Value is one of the following values: (admin)
+2026-07-05 11:49:25.477 +03:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2026-07-05 11:49:25.478 +03:30 [INF] HTTP GET /admin/anything → 403 (8ms)
+2026-07-05 11:49:25.480 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/admin/anything - 403 0 null 11.4758ms
+2026-07-05 11:49:26.933 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:49:26.934 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:49:56.946 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:49:56.946 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:50:05.180 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/admin/anything - null null
+2026-07-05 11:50:05.182 +03:30 [INF] Authorization failed. These requirements were not met:
+ClaimsAuthorizationRequirement:Claim.Type=role and Claim.Value is one of the following values: (admin)
+2026-07-05 11:50:05.183 +03:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2026-07-05 11:50:05.183 +03:30 [INF] HTTP GET /admin/anything → 403 (2ms)
+2026-07-05 11:50:05.184 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/admin/anything - 403 0 null 4.141ms
+2026-07-05 11:50:09.869 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/orders - null null
+2026-07-05 11:50:09.871 +03:30 [INF] Executing endpoint 'orders-route'
+2026-07-05 11:50:09.872 +03:30 [WRN] More than one destination available for cluster 'orders-cluster', load balancing may not be configured correctly. Choosing randomly.
+2026-07-05 11:50:09.873 +03:30 [INF] Proxying to http://localhost:5001/api/api/orders HTTP/2 RequestVersionOrLower 
+2026-07-05 11:50:09.878 +03:30 [INF] Received HTTP/1.1 response 404.
+2026-07-05 11:50:09.879 +03:30 [INF] Executed endpoint 'orders-route'
+2026-07-05 11:50:09.880 +03:30 [INF] HTTP GET /api/orders → 404 (9ms)
+2026-07-05 11:50:09.881 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/orders - 404 0 null 12.0354ms
+2026-07-05 11:50:26.444 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/orders - null null
+2026-07-05 11:50:26.446 +03:30 [INF] Executing endpoint 'orders-route'
+2026-07-05 11:50:26.446 +03:30 [WRN] More than one destination available for cluster 'orders-cluster', load balancing may not be configured correctly. Choosing randomly.
+2026-07-05 11:50:26.447 +03:30 [INF] Proxying to http://localhost:5001/api/api/orders HTTP/2 RequestVersionOrLower 
+2026-07-05 11:50:26.449 +03:30 [INF] Received HTTP/1.1 response 404.
+2026-07-05 11:50:26.450 +03:30 [INF] Executed endpoint 'orders-route'
+2026-07-05 11:50:26.452 +03:30 [INF] HTTP GET /api/orders → 404 (6ms)
+2026-07-05 11:50:26.453 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/orders - 404 0 null 9.2568ms
+2026-07-05 11:50:26.964 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:50:26.965 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:50:27.972 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/orders - null null
+2026-07-05 11:50:27.973 +03:30 [INF] Executing endpoint 'orders-route'
+2026-07-05 11:50:27.974 +03:30 [WRN] More than one destination available for cluster 'orders-cluster', load balancing may not be configured correctly. Choosing randomly.
+2026-07-05 11:50:27.975 +03:30 [INF] Proxying to http://localhost:5003/api/api/orders HTTP/2 RequestVersionOrLower 
+2026-07-05 11:50:27.977 +03:30 [INF] Received HTTP/1.1 response 404.
+2026-07-05 11:50:27.978 +03:30 [INF] Executed endpoint 'orders-route'
+2026-07-05 11:50:27.979 +03:30 [INF] HTTP GET /api/orders → 404 (6ms)
+2026-07-05 11:50:27.981 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/orders - 404 0 null 8.7945ms
+2026-07-05 11:50:56.969 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:50:56.969 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:51:26.983 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:51:26.983 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:51:36.137 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/orders - null null
+2026-07-05 11:51:36.138 +03:30 [INF] Executing endpoint 'orders-route'
+2026-07-05 11:51:36.139 +03:30 [WRN] More than one destination available for cluster 'orders-cluster', load balancing may not be configured correctly. Choosing randomly.
+2026-07-05 11:51:36.140 +03:30 [INF] Proxying to http://localhost:5003/api/api/orders HTTP/2 RequestVersionOrLower 
+2026-07-05 11:51:36.142 +03:30 [INF] Received HTTP/1.1 response 404.
+2026-07-05 11:51:36.143 +03:30 [INF] Executed endpoint 'orders-route'
+2026-07-05 11:51:36.144 +03:30 [INF] HTTP GET /api/orders → 404 (5ms)
+2026-07-05 11:51:36.145 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/orders - 404 0 null 8.0069ms
+2026-07-05 11:51:56.997 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:51:56.997 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:52:27.013 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:52:27.014 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:52:45.141 +03:30 [INF] Loading proxy data from config.
+2026-07-05 11:52:45.416 +03:30 [INF] Loading proxy data from config.
+2026-07-05 11:52:48.341 +03:30 [INF] Application is shutting down...
+2026-07-05 11:52:52.401 +03:30 [INF] User profile is available. Using 'C:\Users\mcf\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-05 11:52:52.447 +03:30 [INF] Loading proxy data from config.
+2026-07-05 11:52:52.525 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:52:52.526 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:52:52.536 +03:30 [INF] Active health state of destination `orders-1` on cluster `orders-cluster` is set to '"Healthy"'.
+2026-07-05 11:52:52.538 +03:30 [INF] Active health state of destination `orders-2` on cluster `orders-cluster` is set to '"Healthy"'.
+2026-07-05 11:52:52.606 +03:30 [INF] Now listening on: http://localhost:5000
+2026-07-05 11:52:52.609 +03:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-05 11:52:52.610 +03:30 [INF] Hosting environment: Development
+2026-07-05 11:52:52.611 +03:30 [INF] Content root path: G:\projects\YarpDemo\ApiGateway
+2026-07-05 11:52:57.756 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/orders - null null
+2026-07-05 11:52:57.824 +03:30 [INF] Executing endpoint 'orders-route'
+2026-07-05 11:52:57.832 +03:30 [WRN] More than one destination available for cluster 'orders-cluster', load balancing may not be configured correctly. Choosing randomly.
+2026-07-05 11:52:57.852 +03:30 [INF] Proxying to http://localhost:5003/api/orders HTTP/2 RequestVersionOrLower 
+2026-07-05 11:52:57.864 +03:30 [INF] Received HTTP/1.1 response 404.
+2026-07-05 11:52:57.871 +03:30 [INF] Executed endpoint 'orders-route'
+2026-07-05 11:52:57.874 +03:30 [INF] HTTP GET /api/orders → 404 (103ms)
+2026-07-05 11:52:57.883 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/orders - 404 0 null 127.9906ms
+2026-07-05 11:53:22.558 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:53:22.558 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:53:36.582 +03:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/admin/anything - null null
+2026-07-05 11:53:36.587 +03:30 [INF] Authorization failed. These requirements were not met:
+ClaimsAuthorizationRequirement:Claim.Type=role and Claim.Value is one of the following values: (admin)
+2026-07-05 11:53:36.590 +03:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2026-07-05 11:53:36.591 +03:30 [INF] HTTP GET /admin/anything → 403 (7ms)
+2026-07-05 11:53:36.593 +03:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/admin/anything - 403 0 null 11.7791ms
+2026-07-05 11:53:52.558 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:53:52.559 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:54:22.568 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:54:22.568 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:54:52.573 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:54:52.573 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:55:22.575 +03:30 [INF] Probing destination `orders-1` on cluster `orders-cluster` completed with the response code `200`.
+2026-07-05 11:55:22.575 +03:30 [INF] Probing destination `orders-2` on cluster `orders-cluster` completed with the response code `200`.

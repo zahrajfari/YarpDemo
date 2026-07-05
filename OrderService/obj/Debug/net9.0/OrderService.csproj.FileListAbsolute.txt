@@ -27,3 +27,13 @@ G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\OrderService.pdb
 G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\OrderService.genruntimeconfig.cache
 G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\ref\OrderService.dll
 G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\OrderService.sourcelink.json
+G:\projects\YarpDemo\OrderService\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+G:\projects\YarpDemo\OrderService\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+G:\projects\YarpDemo\OrderService\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\projects\YarpDemo\OrderService\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+G:\projects\YarpDemo\OrderService\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+G:\projects\YarpDemo\OrderService\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\projects\YarpDemo\OrderService\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+G:\projects\YarpDemo\OrderService\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\OrderService.csproj.AssemblyReference.cache
+G:\projects\YarpDemo\OrderService\obj\Debug\net9.0\OrderSer.4493321F.Up2Date

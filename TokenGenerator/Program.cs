@@ -1,9 +1,15 @@
-﻿using System.IdentityModel.Tokens.Jwt;
+// ─── فایل موقت: TokenGenerator/Program.cs ───────────────
+// این را در یک پروژه console جداگانه بسازید:
+// dotnet new console -n TokenGenerator
+// dotnet add TokenGenerator package System.IdentityModel.Tokens.Jwt
+// ────────────────────────────────────────────────────────
+
+using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
 using Microsoft.IdentityModel.Tokens;
 
-const string Key      = "YarpDemoSuperSecretKey2024!@#$%";
+const string Key = "YarpDemoSuperSecretKey2024!@#$%^&*()";
 const string Issuer   = "YarpDemo";
 const string Audience = "YarpDemoClients";
 
@@ -16,7 +22,7 @@ string MakeToken(string userId, string role)
         new Claim("role", role)
     };
 
-    var secKey  = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Key));
+    var secKey  = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Key)) { KeyId = "yarp-key-1" };
     var creds   = new SigningCredentials(secKey, SecurityAlgorithms.HmacSha256);
 
     var token   = new JwtSecurityToken(

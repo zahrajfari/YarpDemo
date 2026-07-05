@@ -25,7 +25,11 @@
           "net9.0"
         ],
         "sources": {
-          "https://api.nuget.org/v3/index.json": {}
+          "https://api.nuget.org/v3/index.json": {},
+          "https://repo.mvmco.ir/repository/nuget-group/index.json": {},
+          "https://repo.toptec.ir/repository/nexus-group/index.json": {},
+          "https://repo.toptec.ir/repository/nuget-download/index.json": {},
+          "https://starrepo.mvmco.org/repository/nuget-group/index.json": {}
         },
         "frameworks": {
           "net9.0": {
@@ -48,6 +52,12 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[9.0.17, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
